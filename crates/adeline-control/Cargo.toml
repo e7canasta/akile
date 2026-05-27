@@ -1,0 +1,17 @@
+[package]
+name = "adeline-control"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "In-process control plane: pub/sub + query with key expressions"
+
+[dependencies]
+tokio = { workspace = true, features = ["sync", "io-util", "net"] }
+bytes = { workspace = true }
+log = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full"] }

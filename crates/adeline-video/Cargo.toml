@@ -1,0 +1,18 @@
+[package]
+name = "adeline-video"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "H.264 video primitives: NAL types, AVCC/AnnexB conversion, SPS parsing"
+
+[dependencies]
+bytes = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+hex = { workspace = true }
+criterion = "0.5"
+
+[[bench]]
+name = "convert_bench"
+harness = false

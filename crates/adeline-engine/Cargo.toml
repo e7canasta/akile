@@ -1,0 +1,25 @@
+[package]
+name = "adeline-engine"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Async engine: demux → reorder → time → publish (contracts only)"
+
+[dependencies]
+adeline-video = { workspace = true }
+adeline-demux = { workspace = true }
+ffmpeg-next = { workspace = true }
+tokio = { workspace = true }
+bytes = { workspace = true }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+log = { workspace = true }
+tokio-util = "0.7"
+streamhub = { path = "../streamhub" }
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "engine_bench"
+harness = false

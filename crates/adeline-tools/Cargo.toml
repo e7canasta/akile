@@ -1,0 +1,18 @@
+[package]
+name = "adeline-tools"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Video manipulation CLI tools: probe, head, validate"
+
+[[bin]]
+name = "adeline-tools"
+path = "src/main.rs"
+
+[dependencies]
+adeline-video = { workspace = true }
+adeline-demux = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+env_logger = { workspace = true }
+log = { workspace = true }

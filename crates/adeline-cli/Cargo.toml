@@ -1,0 +1,23 @@
+[package]
+name = "adeline-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Adeline CLI: video file to RTSP live stream"
+
+[[bin]]
+name = "adeline"
+path = "src/main.rs"
+
+[dependencies]
+adeline-core = { workspace = true }
+adeline-engine = { workspace = true }
+adeline-demux = { workspace = true }
+adeline-control = { workspace = true }
+clap = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }
+toml = { workspace = true }
+tokio-util = "0.7"

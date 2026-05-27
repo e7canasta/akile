@@ -1,0 +1,21 @@
+[package]
+name = "adeline-demux"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "FFmpeg-next wrapper for MP4 demuxing (H.264 video only)"
+
+[dependencies]
+adeline-video = { workspace = true }
+ffmpeg-next = { workspace = true }
+ffmpeg-sys-next = { workspace = true }
+thiserror = { workspace = true }
+bytes = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "demux_bench"
+harness = false
